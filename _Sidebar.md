@@ -1,17 +1,13 @@
-[Home]()
+[Home](https://github.com/Open-Tenant-System/API/wiki)
+
+
+***
+
 
 <details>
 
 <summary>Planning</summary>
 
-### You can add a header
-
-You can add text within a collapsed section.
-
-You can add an image or a code block, too.
-
-```ruby
-   puts "Hello World"
-```
+For all the planning work that went into this project.
 
 </details>
