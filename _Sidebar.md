@@ -6,7 +6,7 @@
 
 For all the planning work that went into this project.
 
-[Project Objectives and Scopes](https://github.com/Open-Tenant-System/API/wiki/Project-Specification)
+[Project Objectives and Scopes](https://github.com/Open-Tenant-System/API/wiki/Project-Objectives-and-Scopes)
 
 </details>
 
